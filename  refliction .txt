@@ -1,0 +1,5 @@
+When I started researching optical illusions, I looked at different kinds that create depth using only color and shape. I found that geometric illusions, especially ones made from repeating squares can make the viewer feel like they’re falling into a tunnel. That idea inspired me to experiment with color, size, and repetition to make something that feels endless and alive.
+
+Honestly, this project was really fun because every time I changed a  number in the code, the effect completely changed! I enjoyed experimenting a lot and seeing how the illusion reacted.
+
+If this optical illusion were used in the real world, I think it could work well as a digital artwork or even as a browser animation that reacts to sound or mouse movement. It could also be printed on clothing or accessories like shirts or tote bags.
